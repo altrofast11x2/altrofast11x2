@@ -2,16 +2,7 @@
 
 > **I Love What I Make!!**
 
-## 💫 About Me
-
-* 🏆 Currently studying hard for **Skills Competition**
-* 🌐 Interested in **Web & App Service Development**
-* 🚀 Currently learning **PHP & AI** to expand my backend skills
-* 🎮 Developing **RPG Maker games And some Web Services** as a hobby
-
----
-
-# 🛠️ Tech Stack
+# Tech Stack
 
 ### Languages
 
