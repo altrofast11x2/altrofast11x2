@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Cozy!
+# Hi, I'm Cozy!
 
 > **I Love What I Make!!**
 
