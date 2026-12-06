@@ -27,16 +27,35 @@ Student Developer from Korea 🇰🇷
 
 ---
 
+
 ## 🛠️ Languages and Tools
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,java,spring,mysql,firebase,mongodb,postgres,supabase,docker,cloudflare,postman,git,github,phpstorm,idea,vscode,visualstudio,ps,ai&theme=dark" />
+**Languages**
+<br>
+<img src="https://skillicons.dev/icons?i=html,css,js,php,java&theme=dark" />
 
-## 🎮 Other Tools
+**Frameworks**
+<br>
+<img src="https://skillicons.dev/icons?i=spring&theme=dark" />
 
-<img src="https://img.shields.io/badge/RPG_Maker_MZ-8B5CF6?style=flat-square" />
+**Database & Backend**
+<br>
+<img src="https://skillicons.dev/icons?i=mysql,firebase,mongodb,postgres,supabase&theme=dark" />
+<img src="https://img.shields.io/badge/Oracle_DB-F80000?style=flat-square&logo=oracle&logoColor=white" />
+
+**Development Tools**
+<br>
+<img src="https://skillicons.dev/icons?i=phpstorm,idea,vscode,visualstudio,docker,cloudflare,postman,git,github&theme=dark" />
+
+**Design**
+<br>
+<img src="https://skillicons.dev/icons?i=ps,ai&theme=dark" />
 <img src="https://img.shields.io/badge/GIMP-5C5543?style=flat-square&logo=gimp&logoColor=white" />
 <img src="https://img.shields.io/badge/Aseprite-7D929E?style=flat-square&logo=aseprite&logoColor=white" />
-<img src="https://img.shields.io/badge/Oracle_DB-F80000?style=flat-square&logo=oracle&logoColor=white" />
+
+**Game Development**
+<br>
+<img src="https://img.shields.io/badge/RPG_Maker_MZ-8B5CF6?style=flat-square" />
 
 ## 🤖 AI Tools
 
