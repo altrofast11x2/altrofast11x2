@@ -4,7 +4,7 @@ I'm a student developer in Korea 🇰🇷
 
 I enjoy building web applications and exploring new technologies.
 
-- 🌱 Currently learning **Java & Spring**
+- 🌱 Currently learning **html,css,js,php**
 - 💻 Interested in Web Development and Software Engineering
 - 🚀 Always exploring and building new things
 
