@@ -1,31 +1,48 @@
-
 # 👨‍💻 About Me
 
 I'm a student developer in Korea 🇰🇷
 
-I enjoy building web applications, exploring new technologies, and developing software.
+I enjoy building web applications and exploring new technologies.
 
 - 🌱 Currently learning **Java & Spring**
 - 💻 Interested in Web Development and Software Engineering
-- 🚀 Always exploring new technologies
+- 🚀 Always exploring and building new things
 
 ---
 
-# 🛠️ Languages and Tools
+# 🛠️ Tech Stack
 
-### 💻 Development
-<img src="https://skillicons.dev/icons?i=html,css,js,php,java,spring,mysql&theme=dark" />
+### 💻 Languages
+<img src="https://skillicons.dev/icons?i=html,css,js,php,java&theme=dark" />
 
-### 🎨 Design
-<img src="https://skillicons.dev/icons?i=ps,ai,gimp&theme=dark" />
+### ⚡ Frameworks
+<img src="https://skillicons.dev/icons?i=spring&theme=dark" />
 
-### 🗄️ Database
-<img src="https://skillicons.dev/icons?i=oracle,supabase,mongodb,postgres&theme=dark" />
+### 🗄️ Database & Backend
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase&theme=dark" />
+<img src="https://img.shields.io/badge/Oracle_Database-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
 
-### ⚙️ DevOps & Tools
-<img src="https://skillicons.dev/icons?i=docker,cloudflare,postman,git,github,vscode&theme=dark" />
+---
 
-### 🤖 AI Tools
+# 📚 Development Tools
+
+### 🖥️ IDEs & Editors
+<img src="https://skillicons.dev/icons?i=phpstorm,idea,vscode,visualstudio&theme=dark" />
+
+### ⚙️ DevOps & API Tools
+<img src="https://skillicons.dev/icons?i=docker,cloudflare,postman,git,github&theme=dark" />
+
+---
+
+# 🎨 Design Tools
+
+<img src="https://skillicons.dev/icons?i=ps,ai&theme=dark" />
+<img src="https://img.shields.io/badge/GIMP-5C5543?style=for-the-badge&logo=gimp&logoColor=white" />
+
+---
+
+# 🤖 AI Tools
+
 <img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=for-the-badge&logo=openai&logoColor=white" />
 <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
 
