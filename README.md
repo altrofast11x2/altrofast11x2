@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 <a href="https://github.com/altrofast11x2">
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
@@ -33,9 +32,13 @@ Student Developer from Korea 🇰🇷
 <br><br>
 <img src="https://skillicons.dev/icons?i=html,css,js,php,java&theme=dark" />
 
+**Libraries**
+<br><br>
+<img src="https://skillicons.dev/icons?i=jquery&theme=dark" />
+
 **Frameworks**
 <br><br>
-<img src="https://skillicons.dev/icons?i=spring&theme=dark" />
+<img src="https://skillicons.dev/icons?i=spring,bootstrap&theme=dark" />
 
 **Database & Backend**
 <br><br>
